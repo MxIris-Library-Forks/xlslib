@@ -1,0 +1,4 @@
+module Cxlslib {
+    umbrella header "xlslib.h"
+    export *
+}
