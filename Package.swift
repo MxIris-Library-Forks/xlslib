@@ -23,7 +23,7 @@ let haveDefines: [String] = [
 ]
 
 let package = Package(
-    name: "swift-xlslib",
+    name: "xlslib",
     products: [
         .library(name: "Cxlslib", targets: ["Cxlslib"]),
         .library(name: "XLSWriter", targets: ["XLSWriter"]),
