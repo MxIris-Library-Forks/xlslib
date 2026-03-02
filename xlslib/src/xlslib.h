@@ -1054,6 +1054,7 @@ EXTERN_TYPE	void xlsWorkBookWindPosition(workbook *w, unsigned16_t horz, unsigne
 EXTERN_TYPE	void xlsWorkBookWindSize(workbook *w, unsigned16_t horz, unsigned16_t vert);
 EXTERN_TYPE	void xlsWorkBookFirstTab(workbook *w, unsigned16_t firstTab);
 EXTERN_TYPE	void xlsWorkBookTabBarWidth(workbook *w, unsigned16_t width);
+EXTERN_TYPE	bool xlsWorkbookSetColor(workbook *w, unsigned8_t r, unsigned8_t g, unsigned8_t b, unsigned8_t idx);
 EXTERN_TYPE	int xlsWorkbookDump(workbook *w, const char *filename);
 
 // Worksheet
@@ -1174,6 +1175,7 @@ EXTERN_TYPE unsigned8_t xlsXformatGetIndent(xf_t *x);
 EXTERN_TYPE void xlsXformatSetTxtOrientation(xf_t *x, txtori_option_t ori_option);
 EXTERN_TYPE unsigned8_t xlsXformatGetTxtOrientation(xf_t *x);
 EXTERN_TYPE void xlsXformatSetFillFGColor(xf_t *x, color_name_t color);
+EXTERN_TYPE void xlsXformatSetFillFGColorIdx(xf_t *x, unsigned8_t color);
 EXTERN_TYPE unsigned16_t xlsXformatGetFillFGColorIdx(xf_t *x);
 EXTERN_TYPE void xlsXformatSetFillBGColor(xf_t *x, color_name_t color);
 EXTERN_TYPE unsigned16_t xlsXformatGetFillBGColorIdx(xf_t *x);
@@ -1205,6 +1207,7 @@ EXTERN_TYPE unsigned8_t xlsFontGetUnderlineStyle(font_t *f);
 EXTERN_TYPE void xlsFontSetScriptStyle(font_t *f, script_option_t fntscript);
 EXTERN_TYPE unsigned16_t xlsFontGetScriptStyle(font_t *f);
 EXTERN_TYPE void xlsFontSetColor(font_t *f, color_name_t fntcolor);
+EXTERN_TYPE void xlsFontSetColorIdx(font_t *f, unsigned8_t fntcolor);
 EXTERN_TYPE unsigned16_t xlsFontGetColorIdx(font_t *f);
 EXTERN_TYPE void xlsFontSetItalic(font_t *f, bool italic);
 EXTERN_TYPE void xlsFontSetStrikeout(font_t *f, bool so);

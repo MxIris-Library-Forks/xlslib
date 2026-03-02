@@ -66,6 +66,11 @@ public struct ExtendedFormat {
         xlsXformatSetFillFGColor(handle, color.cValue)
     }
 
+    /// Set fill foreground color using a raw BIFF8 palette index (0x08-0x3F).
+    public func setFillForegroundColorIndex(_ index: UInt8) {
+        xlsXformatSetFillFGColorIdx(handle, index)
+    }
+
     public var fillForegroundColorIndex: UInt16 { xlsXformatGetFillFGColorIdx(handle) }
 
     public func setFillBackgroundColor(_ color: Color) {

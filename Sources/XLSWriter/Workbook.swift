@@ -71,6 +71,20 @@ public struct Workbook: ~Copyable {
         xlsWorkBookTabBarWidth(handle, width)
     }
 
+    // MARK: - Palette
+
+    /// Customize a palette color entry with an exact RGB value.
+    /// - Parameters:
+    ///   - r: Red component (0-255)
+    ///   - g: Green component (0-255)
+    ///   - b: Blue component (0-255)
+    ///   - index: Palette index (8-63). The BIFF8 palette has 56 user-customizable slots.
+    /// - Returns: `true` if the color was set successfully.
+    @discardableResult
+    public func setColor(r: UInt8, g: UInt8, b: UInt8, at index: UInt8) -> Bool {
+        xlsWorkbookSetColor(handle, r, g, b, index)
+    }
+
     // MARK: - Output
 
     public func dump(to path: String) throws {

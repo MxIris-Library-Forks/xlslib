@@ -45,6 +45,11 @@ public struct Font {
         xlsFontSetColor(handle, color.cValue)
     }
 
+    /// Set font color using a raw BIFF8 palette index (0x08-0x3F).
+    public func setColorIndex(_ index: UInt8) {
+        xlsFontSetColorIdx(handle, index)
+    }
+
     public var colorIndex: UInt16 { xlsFontGetColorIdx(handle) }
 
     public func setItalic(_ italic: Bool) {
