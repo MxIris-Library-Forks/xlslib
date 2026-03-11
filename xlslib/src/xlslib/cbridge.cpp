@@ -101,6 +101,8 @@ extern "C" {
 																{ w->firstTab(firstTab); }
 	void xlsWorkBookTabBarWidth(workbook *w, unsigned16_t width)
 																{ w->tabBarWidth(width); }
+	bool xlsWorkbookSetColor(workbook *w, unsigned8_t r, unsigned8_t g, unsigned8_t b, unsigned8_t idx)
+																{ return w->setColor(r, g, b, idx); }
 	int xlsWorkbookDump(workbook *w, const char *filename)			{
 																	std::string str = filename;
 																	return w->Dump(str);
@@ -400,6 +402,7 @@ extern "C" {
 	unsigned8_t xlsXformatGetTxtOrientation(xf_t *x)			{ return x->GetTxtOrientation(); }
 	/* Fill Foreground color option wrappers*/
 	void xlsXformatSetFillFGColor(xf_t *x, color_name_t color)	{ return x->SetFillFGColor(color); }
+	void xlsXformatSetFillFGColorIdx(xf_t *x, unsigned8_t color)	{ return x->SetFillFGColor(color); }
 	unsigned16_t xlsXformatGetFillFGColorIdx(xf_t *x)			{ return x->GetFillFGColorIdx(); }
 	/* Fill Background color option wrappers*/
 	void xlsXformatSetFillBGColor(xf_t *x, color_name_t color)	{ return x->SetFillBGColor(color); }
@@ -459,6 +462,7 @@ extern "C" {
 	unsigned16_t xlsFontGetScriptStyle(font_t *f)				{ return f->GetScriptStyle(); }
 	/* FONT script wrappers*/
 	void xlsFontSetColor(font_t *f, color_name_t fntcolor)		{ return f->SetColor(fntcolor); }
+	void xlsFontSetColorIdx(font_t *f, unsigned8_t fntcolor)	{ return f->SetColor(fntcolor); }
 	unsigned16_t xlsFontGetColorIdx(font_t *f)					{ return f->GetColorIdx(); }
 	void xlsFontSetItalic(font_t *f, bool italic)				{ return f->SetItalic(italic); }
 	void xlsFontSetStrikeout(font_t *f, bool so)				{ return f->SetStrikeout(so); }
